@@ -1,48 +1,40 @@
-# 🏦 Bank Job CV Format Bangladesh — Easy CV BD | ব্যাংক চাকরির সিভি ফরম্যাট
+# Bank Job CV Format Bangladesh — ব্যাংক চাকরির সিভি ফরম্যাট
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+ব্যাংক এমন মানুষ খোঁজে, যাকে টাকা, হিসাব ও গ্রাহকের বিষয়ে বিশ্বাস করা যায়। বাংলাদেশ ব্যাংক, রাষ্ট্রায়ত্ত ব্যাংক ও বেসরকারি ব্যাংকের জন্য ভালো **bank job CV** এক বা দুই পৃষ্ঠায় নির্ভুল তথ্য, সংখ্যায় প্রমাণিত দক্ষতা ও পরিষ্কার উপস্থাপনা তুলে ধরে। এই গাইডে section অনুযায়ী কাঠামো ও নমুনা দেওয়া হলো।
 
-**Bank job CV format for Bangladesh** by Easy CV BD — professional format for Bangladesh Bank, state banks, private banks and financial institutions.
+👉 **[Bank CV format ও sample দেখুন](https://easycvbd.com/bank-job-cv-format)** · [CV তৈরি করুন](https://easycvbd.com/resume)
 
-**Easy CV BD-এর বাংলাদেশের ব্যাংক চাকরির সিভি ফরম্যাট** — বাংলাদেশ ব্যাংক, রাষ্ট্রায়ত্ত ব্যাংক, প্রাইভেট ব্যাংক ও আর্থিক প্রতিষ্ঠানের জন্য পেশাদার ফরম্যাট।
+## CV-তে যা যা থাকবে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **নাম ও যোগাযোগ** — এনআইডি অনুযায়ী পুরো নাম, সচল মোবাইল, professional email ও জেলাসহ বর্তমান ঠিকানা
+- **Professional summary** — তিন লাইনে ডিগ্রি, সবচেয়ে শক্তিশালী দক্ষতা ও কোন পদের জন্য আবেদন
+- **Education table** — Masters, Honours, HSC ও SSC; প্রতিষ্ঠান, সাল ও CGPA/GPA সার্টিফিকেট অনুযায়ী হুবহু
+- **Experience ও internship** — branch internship, accounts, cash handling বা customer service; তারিখ ও পরিমাপযোগ্য দায়িত্বসহ
+- **Banking ও computer skills** — MS Excel formula ও report, accounting-এর মূল বিষয়, KYC ও documentation সম্পর্কে ধারণা, typing ও English
+- **Training, personal details ও reference** — প্রাসঙ্গিক course, জন্মতারিখ, জাতীয়তা, স্থায়ী ঠিকানা ও দুজন reference (অনুমতি নিয়ে)
 
-## 🔗 Links / লিংক
+## নমুনা summary
 
-| Item | Link |
-|---|---|
-| 👉 Live bank CV format / লাইভ ব্যাংক সিভি ফরম্যাট | https://easycvbd.com/bank-job-cv-format |
-| 📄 CV maker / সিভি মেকার | https://easycvbd.com/resume |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+> BBA graduate in Finance with a three-month branch internship, strong Excel and reconciliation skills, applying for Probationary Officer.
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+নিজের ডিগ্রি, internship ও দক্ষতা অনুযায়ী বাক্যটি মানিয়ে নিন।
 
-| English | বাংলা |
-|---|---|
-| Bank officer/trainee CV structure | ব্যাংক অফিসার/ট্রেইনি সিভি কাঠামো |
-| Education, skills & experience sections | শিক্ষা, দক্ষতা ও অভিজ্ঞতা অংশ |
-| Computer & language skills | কম্পিউটার ও ভাষা দক্ষতা |
-| Clean professional layout | পরিষ্কার পেশাদার লেআউট |
+## ব্যাংক CV-র গুরুত্বপূর্ণ টিপস
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+- বিশেষণের বদলে সংখ্যা লিখুন — কত account, কত cash reconciliation, কত গ্রাহক সামলেছেন
+- CGPA, সাল বা মোবাইল নম্বরে একটি সংখ্যাও ভুল করবেন না; ব্যাংক প্রতিটি তথ্য যাচাই করে
+- Experience বানিয়ে লিখবেন না — background check কঠোর হয়
+- প্রতিটি circular অনুযায়ী summary ও application letter বদলান (Probationary Officer, Officer Cash ইত্যাদি)
+- ছবি ও স্বাক্ষরে circular-এর size মানুন — [Bank Size Photo Crop](https://easycvbd.com/tools/bank-size-photo-crop.php) ও [Signature Pad](https://easycvbd.com/tools/signature-pad.php) ব্যবহার করুন
 
-1. 👉 Open the live format page. / লাইভ ফরম্যাট পেজ খুলুন।
-2. ✍️ Fill education, skills and experience. / শিক্ষা, দক্ষতা ও অভিজ্ঞতা দিন।
-3. ✅ Check CGPA/results and contact details, then download. / সিজিপিএ/ফলাফল ও যোগাযোগ দেখে ডাউনলোড করুন।
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**Fresher হলে experience কীভাবে দেখাব?**
+Internship, part-time accounts কাজ ও Excel দক্ষতা সামনে রাখুন; সৎ ছোট CV লম্বা বানানো CV-র চেয়ে ভালো।
 
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+**Photo লাগবে কি?**
+Portal-এ সাধারণত formal dress-এ plain background-এর সাম্প্রতিক রঙিন ছবি চাওয়া হয়; circular দেখে নিন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-`bank job cv format bangladesh` · `bank cv format bd` · `ব্যাংক চাকরির সিভি ফরম্যাট` · `ব্যাংক সিভি` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| For private banks? | প্রাইভেট ব্যাংকে চলবে কি? | ✅ Yes. / হ্যাঁ। |
-| Fresher bank CV? | ফ্রেশার ব্যাংক সিভি? | ✅ Yes, highlight education/skills. / হ্যাঁ, শিক্ষা/দক্ষতা তুলে ধরুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — bank CV format, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
